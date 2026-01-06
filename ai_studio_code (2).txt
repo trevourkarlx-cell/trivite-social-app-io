@@ -1,0 +1,31 @@
+{
+  "name": "Copy of Trivite social app",
+  "short_name": "Trivite",
+  "description": "The world's most secure social OS. Absolute sovereignty and high-performance messaging.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "orientation": "portrait",
+  "display": "standalone",
+  "categories": [
+    "social",
+    "security",
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1614850523296-e84e09adad40?q=80&w=192&h=192&auto=format&fit=crop",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1614850523296-e84e09adad40?q=80&w=512&h=512&auto=format&fit=crop",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
